@@ -1,0 +1,27 @@
+{
+    "_rows": 100,
+    "task": "classification",
+    "target_col": "churn",
+    "fields": {
+        "id": "uuid",
+        "created_at": "datetime",
+        "age": "int_range_18_90",
+        "monthly_charges": "float_positive",
+        "total_charges": "float_positive",
+        "contract_type": [
+            "Month-to-month",
+            "One year",
+            "Two year"
+        ],
+        "payment_method": [
+            "Electronic check",
+            "Mailed check",
+            "Bank transfer",
+            "Credit card"
+        ],
+        "churn": [
+            0,
+            1
+        ]
+    }
+}

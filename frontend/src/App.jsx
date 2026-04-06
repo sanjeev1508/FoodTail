@@ -52,7 +52,14 @@ export default function App() {
           task: "classification"
         });
         
-        setMessages(prev => [...prev, {role: 'system', text: res.data.message}]);
+        if (res.data.status === 'error') {
+            setMessages(prev => [...prev, {
+              role: 'system', 
+              text: `Search failed: ${res.data.error}. ${res.data.suggestion || ''}`
+            }]);
+        } else {
+            setMessages(prev => [...prev, {role: 'system', text: res.data.message}]);
+        }
       } else {
         // Modification Step
         setMessages(prev => [...prev, {role: 'system', text: `Applying modification...`}]);

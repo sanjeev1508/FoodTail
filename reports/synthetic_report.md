@@ -1,5 +1,5 @@
 # Synthetic Data Generation Report
 
-- Rows: 100
-- Columns: 8
+- Rows: 500
+- Columns: 7
 Schema used saved at `synthetic_schema.json`.

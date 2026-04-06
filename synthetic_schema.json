@@ -1,25 +1,23 @@
 {
-    "_rows": 100,
+    "_rows": 500,
     "task": "classification",
-    "target_col": "churn",
+    "target_col": "target",
     "fields": {
         "id": "uuid",
         "created_at": "datetime",
-        "age": "int_range_18_90",
-        "monthly_charges": "float_positive",
-        "total_charges": "float_positive",
-        "contract_type": [
-            "Month-to-month",
-            "One year",
-            "Two year"
+        "feature_1": "float_normal",
+        "feature_2": "float_normal",
+        "category_1": [
+            "A",
+            "B",
+            "C",
+            "D"
         ],
-        "payment_method": [
-            "Electronic check",
-            "Mailed check",
-            "Bank transfer",
-            "Credit card"
+        "category_2": [
+            "X",
+            "Y"
         ],
-        "churn": [
+        "target": [
             0,
             1
         ]

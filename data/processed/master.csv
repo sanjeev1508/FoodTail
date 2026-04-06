@@ -1,0 +1,56 @@
+cpe_name,title,deprecated,last_modified,created
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3200a:-:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3200A,False,2007-09-14T17:36:49.090,2007-08-23T21:05:57.937
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3201a:-:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3201A,False,2007-09-14T17:36:49.090,2007-08-23T21:05:57.937
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3202a:-:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3202A,False,2007-09-14T17:36:49.090,2007-08-23T21:05:57.937
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3203a:-:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3203A,False,2007-09-14T17:36:49.090,2007-08-23T21:05:57.937
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3204a:-:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3204A,False,2007-09-14T17:36:49.090,2007-08-23T21:05:57.937
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3205a:-:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3205A,False,2007-09-14T17:36:49.090,2007-08-23T21:05:57.937
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3210a:-:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3210A,False,2007-09-14T17:36:49.090,2007-08-23T21:05:57.937
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3200a:a.03.07:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3200A version A.03.07,False,2007-09-14T17:36:49.090,2007-08-23T21:16:59.567
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3201a:a.03.07:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3201A version A.03.07,False,2007-09-14T17:36:49.090,2007-08-23T21:16:59.567
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3202a:a.03.07:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3202A version A.03.07,False,2007-09-14T17:36:49.090,2007-08-23T21:16:59.567
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3203a:a.03.07:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3203A version A.03.07,False,2007-09-14T17:36:49.090,2007-08-23T21:16:59.567
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3204a:a.03.07:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3204A version A.03.07,False,2007-09-14T17:36:49.090,2007-08-23T21:16:59.567
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3205a:a.03.07:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3205A version A.03.07,False,2007-09-14T17:36:49.090,2007-08-23T21:16:59.567
+cpe:2.3:h:hp:advancestack_10base-t_switching_hub_j3210a:a.03.07:*:*:*:*:*:*:*,cpe:/h:HP:AdvanceStack 10Base-T Switching Hub J3210A version A.03.07,False,2007-09-14T17:36:49.090,2007-08-23T21:16:59.567
+cpe:2.3:a:cpe17:autorun_killer:1.7.1:*:*:*:*:*:*:*,CPE17 Autorun Killer 1.7.1,False,2012-07-30T16:22:50.127,2012-07-26T18:56:55.717
+cpe:2.3:a:cpe17:autorun_killer:1.8.6:*:*:*:*:*:*:*,CPE17 Autorun Killer 1.8.6,False,2012-07-30T16:22:50.190,2012-07-26T18:56:55.870
+cpe:2.3:h:ge:pacsystems_rx3i_cpe305:-:*:*:*:*:*:*:*,General Electric PACSystems RX3i CPE 305,False,2021-06-08T13:51:55.780,2018-06-21T17:40:37.500
+cpe:2.3:h:ge:pacsystems_rx3i_cpe310:-:*:*:*:*:*:*:*,General Electric PACSystems RX3i CPE 310,False,2021-06-08T13:51:55.780,2018-06-21T17:40:37.500
+cpe:2.3:h:ge:rx3i_cpe330:-:*:*:*:*:*:*:*,General Electric RX3i CPE330,False,2021-06-08T13:51:55.780,2018-06-21T17:40:37.500
+cpe:2.3:h:ge:rx3i_cpe_400:-:*:*:*:*:*:*:*,General Electric RX3i CPE 400,False,2021-06-08T13:51:55.780,2018-06-21T17:40:37.500
+cpe:2.3:o:ge:pacsystems_rsti-ep_cpe_100_firmware:-:*:*:*:*:*:*:*,General Electric PACSystems RSTi-EP CPE 100 Firmware,False,2021-06-08T13:51:55.780,2018-06-21T17:40:37.500
+cpe:2.3:h:ge:pacsystems_rsti-ep_cpe_100:-:*:*:*:*:*:*:*,General Electric PACSystems RSTi-EP CPE 100,False,2021-06-08T13:51:55.780,2018-06-21T17:40:37.500
+cpe:2.3:o:ge:pacsystems_rx3i_cpe305_firmware:9.20:*:*:*:*:*:*:*,General Electric PACSystems RX3i CPE 305 Firmware 9.20,False,2021-06-08T13:51:55.780,2018-06-22T19:04:07.707
+cpe:2.3:o:ge:pacsystems_rx3i_cpe310_firmware:9.20:*:*:*:*:*:*:*,General Electric PACSystems RX3i CPE 310 Firmware 9.20,False,2021-06-08T13:51:55.780,2018-06-22T19:04:12.830
+cpe:2.3:o:ge:rx3i_cpe330_firmware:9.21:*:*:*:*:*:*:*,General Electric RX3i CPE330 Firmware 9.21,False,2021-06-08T13:51:55.780,2018-06-22T19:04:20.160
+cpe:2.3:o:ge:rx3i_cpe_400_firmware:9.30:*:*:*:*:*:*:*,General Electric RX3i CPE 400 Firmware 9.30,False,2021-06-08T13:51:55.780,2018-06-22T19:04:30.597
+cpe:2.3:o:cdatatec:epon_cpe-wifi_devices_firmware:2.0.4-x000:*:*:*:*:*:*:*,C-Data Technology EPON CPE-WiFi Devices Firmware 2.0.4-X000,False,2021-06-16T15:03:35.833,2019-01-14T16:08:30.563
+cpe:2.3:h:zte:wf820\+_lte_outdoor_cpe:-:*:*:*:*:*:*:*,ZTE WF820+ LTE Outdoor CPE,False,2021-08-13T18:53:03.153,2019-06-12T17:12:51.353
+cpe:2.3:o:zte:wf820\+_lte_outdoor_cpe_firmware:1.0.0b06:*:*:*:*:*:*:*,Zte Wf820+ Lte Outdoor Cpe Firmware 1.0.0b06,False,2021-05-28T17:54:35.947,2019-06-12T17:13:06.417
+cpe:2.3:h:emerson:rx3i_cpe100:-:*:*:*:*:*:*:*,Emerson RX3i CPE100,False,2020-02-24T18:52:53.880,2020-02-24T18:52:53.880
+cpe:2.3:h:emerson:rx3i_cpe115:-:*:*:*:*:*:*:*,Emerson RX3i CPE115,False,2020-02-24T18:52:54.253,2020-02-24T18:52:54.253
+cpe:2.3:h:emerson:rx3i_cpe302:-:*:*:*:*:*:*:*,Emerson RX3i CPE302,False,2020-02-24T18:52:54.927,2020-02-24T18:52:54.927
+cpe:2.3:h:emerson:rx3i_cpe305:-:*:*:*:*:*:*:*,Emerson RX3i CPE305,False,2020-02-24T18:52:55.427,2020-02-24T18:52:55.427
+cpe:2.3:h:emerson:rx3i_cpe310:-:*:*:*:*:*:*:*,Emerson RX3i CPE310,False,2020-02-24T18:52:55.927,2020-02-24T18:52:55.927
+cpe:2.3:h:emerson:rx3i_cpe330:-:*:*:*:*:*:*:*,Emerson RX3i CPE330,False,2020-02-24T18:52:56.520,2020-02-24T18:52:56.520
+cpe:2.3:h:emerson:rx3i_cpe400:-:*:*:*:*:*:*:*,Emerson RX3i CPE400,False,2020-02-24T18:52:56.987,2020-02-24T18:52:56.987
+cpe:2.3:o:emerson:rx3i_cpe100_firmware:-:*:*:*:*:*:*:*,Emerson RX3i CPE100 Firmware,False,2020-02-24T18:52:58.690,2020-02-24T18:52:58.690
+cpe:2.3:o:emerson:rx3i_cpe100_firmware:r9.85:*:*:*:*:*:*:*,Emerson RX3i CPE100 Firmware R9.85,False,2020-02-24T18:53:07.847,2020-02-24T18:53:07.847
+cpe:2.3:o:emerson:rx3i_cpe115_firmware:-:*:*:*:*:*:*:*,Emerson RX3i CPE115 Firmware,False,2020-02-24T18:53:07.973,2020-02-24T18:53:07.973
+cpe:2.3:o:emerson:rx3i_cpe115_firmware:r9.85:*:*:*:*:*:*:*,Emerson RX3i CPE115 Firmware R9.85,False,2020-02-24T18:53:08.410,2020-02-24T18:53:08.410
+cpe:2.3:o:emerson:rx3i_cpe302_firmware:-:*:*:*:*:*:*:*,Emerson RX3i CPE302 Firmware,False,2020-02-24T18:53:08.550,2020-02-24T18:53:08.550
+cpe:2.3:o:emerson:rx3i_cpe302_firmware:r9.90:*:*:*:*:*:*:*,Emerson RX3i CPE302 Firmware R9.90,False,2020-02-24T18:53:08.910,2020-02-24T18:53:08.910
+cpe:2.3:o:emerson:rx3i_cpe305_firmware:-:*:*:*:*:*:*:*,Emerson RX3i CPE305 Firmware,False,2020-02-24T18:53:09.083,2020-02-24T18:53:09.083
+cpe:2.3:o:emerson:rx3i_cpe305_firmware:r9.90:*:*:*:*:*:*:*,Emerson RX3i CPEe305 Firmware R9.90,False,2020-02-24T18:53:09.503,2020-02-24T18:53:09.503
+cpe:2.3:o:emerson:rx3i_cpe310_firmware:-:*:*:*:*:*:*:*,Emerson RX3i CPE310 Firmware,False,2020-02-24T18:53:09.677,2020-02-24T18:53:09.677
+cpe:2.3:o:emerson:rx3i_cpe310_firmware:r9.90:*:*:*:*:*:*:*,Emerson RX3i CPE310 Firmware R9.90,False,2020-02-24T18:53:10.083,2020-02-24T18:53:10.083
+cpe:2.3:o:emerson:rx3i_cpe330_firmware:-:*:*:*:*:*:*:*,Emerson RX3i CPE330 Firmware,False,2020-02-24T18:53:10.270,2020-02-24T18:53:10.270
+cpe:2.3:o:emerson:rx3i_cpe330_firmware:r9.90:*:*:*:*:*:*:*,Emerson RX3i CPE330 Firmware R9.90,False,2020-02-24T18:53:10.660,2020-02-24T18:53:10.660
+cpe:2.3:o:emerson:rx3i_cpe400_firmware:-:*:*:*:*:*:*:*,Emerson RX3i CPE400 Firmware,False,2020-02-24T18:53:10.880,2020-02-24T18:53:10.880
+cpe:2.3:o:emerson:rx3i_cpe400_firmware:r9.90:*:*:*:*:*:*:*,Emerson RX3i CPE400 Firmware R9.90,False,2020-02-24T18:53:11.270,2020-02-24T18:53:11.270
+cpe:2.3:a:niftypm:nifty-pm:cpe_2.3:*:*:*:*:*:*:*,Nifty Nifty-PM CPE 2.3,False,2021-02-09T16:14:04.200,2021-02-09T16:14:04.200
+cpe:2.3:o:tian-jie:cpe906-3_firmware:mv8.003:*:*:*:*:*:*:*,Tian-jie CPE906-3 FIRMWARE MV8.003,False,2023-09-28T21:37:07.280,2023-09-28T21:37:07.280
+cpe:2.3:a:tianjie:cpe906-3:web5.0_lcd_20200513:*:*:*:*:*:*:*,Tianjie CPE906-3 WEB5.0 LCD 20200513,False,2023-12-16T04:01:59.527,2023-12-16T04:01:59.527
+cpe:2.3:o:tianjie:cpe906-3_firmware:mv8.003:*:*:*:*:*:*:*,Tianjie CPE906-3 FIRMWARE MV8.003,False,2023-09-28T21:37:07.280,2023-09-28T21:37:07.280
+cpe:2.3:h:tianjie:cpe906-3:cpf906-v5.0_lcd_20200513:*:*:*:*:*:*:*,Tianjie CPE906-3 CPF906-V5.0 LCD 20200513,False,2023-09-22T21:13:32.977,2023-09-22T21:13:32.977
